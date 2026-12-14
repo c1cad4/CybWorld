@@ -1,21 +1,13 @@
+[**◈ C1CAD4**](https://github.com/c1cad4)　/　`FIELD`　/　`DESIGN`
+
 # CybWorld
 
-Цифровой двойник мира: датчики, экосистемы, фермы и граф физических объектов.
+**Map the last known state of a physical place.**
 
-## Статус
+**Proposal** · Associate observations with stable object IDs, timestamps and units. Preserve the difference between a measured zero and a missing value.
 
-Архитектурный проект: реализация этого компонента ещё не создана.
-Название и описание определяют направление, но не подтверждают готовую возможность.
+**First test** · Send yesterday’s reading after today’s. Keep both in history without moving the current state backwards.
 
-## Место в системе
+---
 
-[Границы подсистем](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md)
-поясняют связь с существующими модулями. Рабочая вертикаль агентов и памяти
-находится в [CybCore](https://github.com/c1cad4/CybCore).
-
-## Критерии следующей реализации
-
-- Явный контракт входных данных, результатов и ошибок.
-- Сквозной сценарий с существующим интегратором вместо отдельного несвязанного demo.
-- Тесты отказов, соответствующие назначению компонента.
-- Реальные измерения или отчётливо обозначенная симуляция.
+Design only · [Component map](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md) · [License](LICENSE)
